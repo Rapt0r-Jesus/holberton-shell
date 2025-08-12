@@ -1,0 +1,9 @@
+#include <stdio.h>
+#include <unistd.h>
+
+int main(void)
+{
+    pid_t ppid = getppid();  // Get the parent process ID
+    printf("Parent PID: %d\n", ppid);
+    return 0;
+}
